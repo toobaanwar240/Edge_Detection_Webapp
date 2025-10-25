@@ -24,3 +24,19 @@ It is designed for students, developers, and researchers who want to understand 
 ```bash
 git clone https://github.com/toobaanwar240/Edge_Detection_Webapp.git
 streamlit run edge_detection.py
+
+
+---
+
+##  Screenshots
+
+###  Canny Edge Detection
+![Canny Edge Detection](screenshots/canny_edge_detection.png)
+
+###  Sobel Edge Detection
+![Sobel Edge Detection](screenshots/sobel_edge_detection.png)
+
+###  Laplacian Edge Detection
+![Laplacian Edge Detection](screenshots/laplacian_edge_detection.png)
+
+
